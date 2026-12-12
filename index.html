@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080b16">
+  <title>Weihnachtsrätsel · 24 Türchen</title>
+  <meta name="description" content="Ein digitaler Adventskalender mit 24 Rätseln. Jeden Tag ein Türchen, fünf Versuche und ein Tipp, wenn es klemmt.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-title" content="Weihnachtsrätsel">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="snow" class="snow" aria-hidden="true"></canvas>
+  <div class="glow glow--one" aria-hidden="true"></div>
+  <div class="glow glow--two" aria-hidden="true"></div>
+
+  <main class="page">
+    <header class="hero">
+      <p class="hero__kicker">24 Türchen · 24 Rätsel</p>
+      <h1 class="hero__title">Weihnachtsrätsel</h1>
+      <p class="hero__lead">Jeden Tag ein Türchen, ein Rätsel zum Grübeln – und ein Tipp, wenn du ihn brauchst.</p>
+      <p class="hero__status"><span class="hero__dot" aria-hidden="true"></span><span id="heroStatus">…</span></p>
+
+      <div class="progress">
+        <div class="progress__meta">
+          <span id="progressLabel">0 von 24 gelöst</span>
+          <span class="progress__spark" aria-hidden="true">❄</span>
+        </div>
+        <div class="progress__track" id="progressBar" role="progressbar" aria-label="Gelöste Türchen" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0">
+          <span class="progress__fill" id="progressFill"></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="calendar" id="calendar" aria-label="Adventskalender mit 24 Türchen"></section>
+
+    <footer class="footer">
+      <p>Jeden Tag ein neues Rätsel. Dein Fortschritt bleibt nur auf diesem Gerät.</p>
+      <button class="footer__reset" id="resetBtn" type="button">Fortschritt zurücksetzen</button>
+    </footer>
+  </main>
+
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet__veil" data-close></div>
+    <section class="sheet__panel" id="sheetPanel" role="dialog" aria-modal="true" aria-label="Türchen" tabindex="-1">
+      <div class="sheet__confetti" id="confetti" aria-hidden="true"></div>
+
+      <div class="sheet__bar">
+        <span class="sheet__badge" id="sheetBadge">Türchen 01</span>
+        <button class="sheet__close" type="button" data-close aria-label="Schließen">✕</button>
+      </div>
+
+      <div id="viewPlay">
+        <div class="sheet__mascot" id="sheetIcon" aria-hidden="true">🎄</div>
+        <h2 class="sr-only" id="sheetTitle">Türchen</h2>
+        <p class="riddle" id="riddleText"></p>
+
+        <form class="answer" id="answerForm" novalidate>
+          <label class="sr-only" for="answerInput">Deine Antwort</label>
+          <input class="answer__input" id="answerInput" name="answer" type="text" placeholder="Deine Antwort …" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" maxlength="80">
+          <button class="answer__btn" id="checkBtn" type="submit">Prüfen</button>
+        </form>
+
+        <div class="attempts">
+          <span class="attempts__label" id="attemptsLabel">Noch 5 Versuche</span>
+          <span class="attempts__dots" id="attemptsDots" aria-hidden="true"></span>
+        </div>
+
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+
+        <div class="hint" id="hintBox" tabindex="-1" hidden>
+          <p class="hint__label">Tipp</p>
+          <p class="hint__text" id="hintText"></p>
+        </div>
+
+        <button class="hint-btn" id="hintBtn" type="button" hidden><span aria-hidden="true">💡</span> Tipp anzeigen</button>
+      </div>
+
+      <div class="win" id="viewWin" hidden>
+        <p class="win__eyebrow">Richtig gelöst</p>
+        <p class="win__answer" id="winAnswer"></p>
+        <p class="win__text" id="winText"></p>
+        <p class="win__riddle" id="winRiddle"></p>
+        <button class="win__close" type="button" data-close>Zurück zum Kalender</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">Für diesen Adventskalender brauchst du JavaScript – sonst bleiben die Türchen leider zu.</p>
+  </noscript>
+
+  <script src="riddles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
