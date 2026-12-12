@@ -99,29 +99,29 @@ tools/make_hash.py  Hilfsskript für neue Antworten
 <details>
 <summary>Alle 24 Antworten anzeigen</summary>
 
-1. Handtuch
-2. Loch
-3. Uhr
-4. Briefmarke
-5. Echo
-6. Fluss
-7. Nadel
-8. Schwamm
-9. Versprechen
-10. Schatten
-11. Landkarte
-12. Handschuh
-13. Brücke
-14. Wolke
-15. Münze
-16. Anker
-17. Stille
-18. Name
-19. Buch
-20. Reißverschluss
-21. Glocke
-22. 12
-23. Tannenbaum
-24. Adventskalender
+1. Zahn
+2. Schuh
+3. Säge
+4. Trommel
+5. Klavier
+6. Kanne
+7. Kamin
+8. Kerze
+9. Schach
+10. Drachen
+11. Monopoly
+12. Morgen
+13. Zeit
+14. Wissen
+15. Erinnerung
+16. R
+17. 20
+18. 2
+19. 5 Cent
+20. 4
+21. 8
+22. 47
+23. 3
+24. 10
 
 </details>

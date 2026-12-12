@@ -56,7 +56,7 @@
   if (preview) currentDay = 24;
   if (simulated) currentDay = dayParam;
 
-  const STORAGE_KEY = `advent-${seasonYear}-v1${overrideMode ? "-demo" : ""}`;
+  const STORAGE_KEY = `advent-${seasonYear}-v2${overrideMode ? "-demo" : ""}`;
 
   let state = {};
   try {
