@@ -161,7 +161,7 @@
         const stored = getState(door.day);
         const solved = Boolean(stored.solved);
         const locked = door.day > currentDay;
-        const isToday = isDecember && !overrideMode && door.day === currentDay;
+        const isToday = isDecember && !overrideMode && door.day === now.getDate();
 
         const button = document.createElement("button");
         button.type = "button";
