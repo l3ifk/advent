@@ -22,11 +22,20 @@ python3 -m http.server 8000
 # dann http://localhost:8000 öffnen
 ```
 
-## Auf GitHub Pages veröffentlichen
+## Veröffentlichung
 
-Einmalig im Repo: **Settings → Pages → Build and Deployment → Source: Deploy from a branch**,
-Branch `main`, Ordner `/ (root)` wählen. Danach ist die Seite unter
-`https://l3ifk.github.io/advent/` erreichbar.
+Die Seite ist live: **https://l3ifk.github.io/advent/**
+
+GitHub Pages baut den Branch `gh-pages` (Root). Nach Änderungen auf `main` also
+beide Branches aktualisieren:
+
+```bash
+git push origin main
+git push origin main:gh-pages
+```
+
+Alternativ in **Settings → Pages** die Quelle auf `main` / `/ (root)` umstellen –
+dann genügt ein Push auf `main`.
 
 ## Datumslogik & Testmodi
 
