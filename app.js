@@ -233,7 +233,7 @@
     els.attemptsDots.replaceChildren(...dots);
 
     const left = Math.max(0, MAX_ATTEMPTS - attempts);
-    if (left === 0) els.attemptsLabel.textContent = "Keine Versuche übrig";
+    if (left === 0) els.attemptsLabel.textContent = "Tipp verfügbar";
     else if (left === 1) els.attemptsLabel.textContent = "Noch 1 Versuch";
     else els.attemptsLabel.textContent = `Noch ${left} Versuche`;
   }
@@ -275,7 +275,7 @@
     renderAttempts(attempts);
 
     if (attempts >= MAX_ATTEMPTS && !hintShown) {
-      setFeedback("Alle fünf Versuche sind verbraucht. Ein Tipp kann dir weiterhelfen.", "is-warn");
+      setFeedback("Fünf Versuche sind vorbei. Ein Tipp kann dir weiterhelfen.", "is-warn");
     }
   }
 
@@ -496,7 +496,11 @@
           updateState(day, { solved: true, solvedAt: Date.now() });
           renderCalendar();
           renderProgress();
-          toast("Türchen gelöst. Schönes Weiterrätseln!");
+          toast(
+            solvedCount() === DOORS.length
+              ? "Alle 24 Türchen gelöst. Frohe Weihnachten!"
+              : "Türchen gelöst. Schönes Weiterrätseln!"
+          );
           if (!els.sheet.hidden && activeDay === day) {
             renderSheet(day, true);
             els.panel.scrollTop = 0;
@@ -518,8 +522,14 @@
         els.input.focus({ preventScroll: true });
 
         if (attempts >= MAX_ATTEMPTS) {
-          setFeedback("Leider falsch. Du hast alle fünf Versuche verbraucht – jetzt hilft dir ein Tipp weiter.", "is-warn");
-          els.hintBtn.hidden = Boolean(getState(day).hint);
+          const hintShown = Boolean(getState(day).hint);
+          els.hintBtn.hidden = hintShown;
+          setFeedback(
+            hintShown
+              ? "Leider falsch. Schau dir den Tipp oben noch einmal an."
+              : "Leider falsch. Ab jetzt kannst du dir einen Tipp anzeigen lassen.",
+            "is-warn"
+          );
         } else {
           const left = MAX_ATTEMPTS - attempts;
           setFeedback(
