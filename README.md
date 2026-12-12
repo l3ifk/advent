@@ -37,6 +37,11 @@ git push origin main:gh-pages
 Alternativ in **Settings → Pages** die Quelle auf `main` / `/ (root)` umstellen –
 dann genügt ein Push auf `main`.
 
+GitHub Pages braucht nach einem Push manchmal bis zu zehn Minuten, bis der neue
+Stand an allen Edge-Standorten ankommt. Bei Änderungen an `styles.css`, `app.js`
+oder `riddles.js` außerdem die `?v=`-Nummer in `index.html` erhöhen – so holen
+sich Browser und CDN garantiert die neue Datei.
+
 ## Datumslogik & Testmodi
 
 Im Dezember richtet sich die Freischaltung nach dem aktuellen Tag
