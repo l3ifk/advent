@@ -56,12 +56,25 @@
   if (preview) currentDay = 24;
   if (simulated) currentDay = dayParam;
 
-  const STORAGE_KEY = `advent-${seasonYear}-v2${overrideMode ? "-demo" : ""}`;
+  const STORAGE_KEY = `advent-${seasonYear}-v3${overrideMode ? "-demo" : ""}`;
+  const LEGACY_KEY = `advent-${seasonYear}-v2${overrideMode ? "-demo" : ""}`;
+  const LEGACY_DAYS = 16; // Türchen 1–16 sind unverändert und behalten ihren Fortschritt
 
   let state = {};
   try {
     const stored = window.localStorage.getItem(STORAGE_KEY);
-    state = stored ? JSON.parse(stored) : {};
+    if (stored) {
+      state = JSON.parse(stored);
+    } else {
+      const legacy = window.localStorage.getItem(LEGACY_KEY);
+      if (legacy) {
+        const old = JSON.parse(legacy) || {};
+        for (let day = 1; day <= LEGACY_DAYS; day += 1) {
+          if (old[day]) state[day] = old[day];
+        }
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      }
+    }
   } catch (error) {
     state = {};
   }

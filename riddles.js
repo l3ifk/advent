@@ -183,88 +183,88 @@ window.ADVENT = {
     icon: "🏠",
     c1: "#4b2a16", c2: "#8a5a2a", accent: "#ffe0b3",
     pattern: "stripes", tilt: -6,
-    question: "Wie viele Neunen stehen in den Zahlen von 1 bis 100?",
-    hint: "Zähle die Einer und die Zehner getrennt.",
-    explanation: "In den Einern steckt zehnmal die 9 (9, 19, … 99), in den Zehnern zehnmal (90–99). Die 99 zählt doppelt – zusammen 20.",
-    reveal: "MDI=",
-    check: ["cd2a56ee1cb695c0678ecbcc9dd040f507a6a5ac1e0f4bdcd45b470e6eb5642c", "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"]
+    question: "Ich habe fünf Finger, aber keine Hand. Ich bin leer, aber ich wärme dich.",
+    hint: "Im Winter trage ich dich paarweise.",
+    explanation: "Der Handschuh hat fünf Finger, ist aber selbst keine Hand; er wärmt, wenn er leer ist.",
+    reveal: "aHVoY3NkbmFI",
+    check: ["11af71a972df8be50339c70f066637bb54dd4175dc4025fda146828805e9bc0f", "75d360a6998b05ff984f545288738f0659d1314a1fa8fa100e9323740fe863eb", "9f94a83d707a195805b3b59e130b1b6bd9684266dbf89fe6b62ec85a4b3c04d9"]
   },
   {
     day: 18,
     icon: "🕊️",
     c1: "#2a3550", c2: "#556a94", accent: "#eef3ff",
     pattern: "dots", tilt: 4,
-    question: "Du hast 9 Kugeln. Eine ist schwerer als die anderen acht. Mit einer Balkenwaage kannst du in wie vielen Wiegevorgängen die schwere Kugel sicher finden?",
-    hint: "Teile die Kugeln in drei Gruppen zu je drei.",
-    explanation: "Erst 3 gegen 3 wiegen: Ist eine Seite schwerer, liegt die Kugel dort, sonst in der dritten Gruppe. Dann 1 gegen 1 wiegen – nach zwei Wiegevorgängen ist sie sicher gefunden.",
-    reveal: "Mg==",
-    check: ["05d737d9fde6687288a736468b4fece8837408e87ec551f5a9914730711aa88e", "9dbe3cfc5af797f3516eb7c92f37fe507b83c13017aa9ddb57b9afe25a75a3a6", "a1dd943f76f9f3fd1f7a15fd61a0b413a21df70c2ac83837533ef5664bc92538", "b768319e38236679c86eee053d500713890bdbd7eee5ec10c37009e53dd66613", "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35", "e1edaf09586348c276f76329f1333c83b70b9797408e4aa9bd2224a1abeca274"]
+    question: "Ich zeige dir dein Gesicht, aber ich habe keins. Ich antworte dir, aber ich spreche nie.",
+    hint: "Du schaust mich an, wenn du dich kämmst.",
+    explanation: "Der Spiegel wirft dein Bild zurück – ohne eigenes Gesicht und ohne Stimme.",
+    reveal: "bGVnZWlwUw==",
+    check: ["cb3ae634eb203d73e890f95632b6abc8359312ad87e94860e18d9aa2fd09dfe3"]
   },
   {
     day: 19,
     icon: "✨",
     c1: "#2d2360", c2: "#5a44a8", accent: "#e2d7ff",
     pattern: "chevron", tilt: -3,
-    question: "Eine Flasche und ein Korken kosten zusammen 1,10 Euro. Die Flasche kostet einen Euro mehr als der Korken. Wie viel kostet der Korken?",
-    hint: "Die Flasche kostet nicht 1 Euro – dann wäre der Unterschied nur 90 Cent.",
-    explanation: "Flasche 1,05 € + Korken 0,05 € = 1,10 €; der Unterschied ist genau 1 €.",
-    reveal: "dG5lQyA1",
-    check: ["1e4510442e84889a587b7a26dd6b3343b4ce27a80681c648071329958fc72f21", "322ee232200c4f9fdfc7ff1100e355056b7036d74bdd94f2cbd7d7ff22596301", "5a96acc64c72c5b2b890cf2855d036cacc054d61a360be4da12c1fa47dc0b480", "e0e80e1f7833ca93c00d171e66435c3b92995a90fcabd88a6dd9ba2dbc8a427d", "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"]
+    question: "Ich bin nicht greifbar, aber ich helfe dir weiter, wenn alles dunkel ist. Ohne mich gibt man auf.",
+    hint: "Man sagt, ich sterbe zuletzt.",
+    explanation: "Die Hoffnung lässt Menschen weitergehen, auch wenn die Lage aussichtslos scheint.",
+    reveal: "Z251bmZmb0g=",
+    check: ["17709ae58cc4e9fb563268a4c32d6220b7d445c0b221ac3311b8dccf5a671a1e"]
   },
   {
     day: 20,
     icon: "🍊",
     c1: "#5a2c12", c2: "#a3501f", accent: "#ffd4a6",
     pattern: "snow", tilt: 5,
-    question: "In einem Raum sind vier Ecken. In jeder Ecke sitzt eine Katze. Vor jeder Katze sitzen drei Katzen. Wie viele Katzen sind es?",
-    hint: "Die Katzen sitzen im Kreis und schauen sich an.",
-    explanation: "Jede Katze sieht die drei anderen – also sind es nur vier Katzen.",
-    reveal: "NA==",
-    check: ["4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a", "6b8baccb2f21e7cc3496c963c276d3ecab2562cf5c7cb1cc1ce525139f9a8d38", "8bc5340163a9241dbbc5a722f3bbf888375511905ca08b969e9b3343f636cb25"]
+    question: "Ich kann dich um die Welt reisen lassen, ohne dass du dich bewegst. Ich bin nur in deinem Kopf und verschwinde, wenn du aufwachst.",
+    hint: "Du erlebst mich jede Nacht.",
+    explanation: "Der Traum spielt sich im Kopf ab und endet beim Aufwachen.",
+    reveal: "bXVhclQ=",
+    check: ["2d9bf91e5ca99ccfa8eecf26f47e2aba89e37212350037a205b8c4248203ea44", "52f1491659b27d3da5d20aaa9b08223d4adc612a6d20aa9d3f4c26df21043e99"]
   },
   {
     day: 21,
     icon: "🎶",
     c1: "#16294d", c2: "#2c4f8a", accent: "#cfe2ff",
     pattern: "grid", tilt: -4,
-    question: "Eine Schnecke fällt in einen 10 Meter tiefen Brunnen. Tagsüber klettert sie 3 Meter hoch, nachts rutscht sie 2 Meter zurück. Wie viele Tage braucht sie, bis sie oben ist?",
-    hint: "Nach jeder Nacht hat sie netto einen Meter geschafft – aber am letzten Tag rutscht sie nicht mehr.",
-    explanation: "Nach 7 Nächten ist sie auf 7 Metern. Am 8. Tag klettert sie von 7 auf 10 Meter und ist oben.",
-    reveal: "OA==",
-    check: ["2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3", "50623aa57ca3ad87ab1f040a9bddf57df8cd02e374987630cfff5d11da120793", "5d9aec5a1b1465c263984792acc104c13ab3b5a6c01468f959e3165c9706dd67", "fb33ab7105db46d8a43042ad35f9c42eb4f1eb4cb7ae1cf4b1490c4cb2a5d585"]
+    question: "Ich bin noch nicht da, aber jeder plant mit mir. Wenn ich eintreffe, bin ich schon Vergangenheit.",
+    hint: "Man fragt dich: „Was machst du in der …?“",
+    explanation: "Die Zukunft liegt vor uns; sobald sie da ist, wird sie zur Gegenwart und dann zur Vergangenheit.",
+    reveal: "dGZudWt1Wg==",
+    check: ["7d0c621ce27941145b580a71cc34376d67deccb2a90243a5840b867f3959395d"]
   },
   {
     day: 22,
     icon: "🥁",
     c1: "#5a1c28", c2: "#962f3d", accent: "#ffd9c9",
     pattern: "rays", tilt: 6,
-    question: "Seerosen verdoppeln ihre Fläche jeden Tag. Am 48. Tag ist der ganze Teich bedeckt. An welchem Tag war er zur Hälfte bedeckt?",
-    hint: "Am Tag davor war es halb so viel.",
-    explanation: "Wenn sich die Fläche täglich verdoppelt, war der Teich am 47. Tag zur Hälfte bedeckt.",
-    reveal: "NzQ=",
-    check: ["31489056e0916d59fe3add79e63f095af3ffb81604691f21cad442a85c7be617", "45af9c0ce6a606acee92d628da540913c119cb0b815985f3ef0669b96c013498", "ab8e06e8bf570e09f63b853f62e78eff54b21766796b3b44da6c2d247983fcb4"]
+    question: "Ich wohne in deinem Kopf, bin unsichtbar und kann dich lähmen. Wenn du mir ins Auge siehst, werde ich oft kleiner.",
+    hint: "Man bekommt mich vor Prüfungen oder im Dunkeln.",
+    explanation: "Die Angst entsteht im Kopf, lähmt und verliert an Macht, wenn man sich ihr stellt.",
+    reveal: "dHNnbkE=",
+    check: ["21a6b2461c6d5c6c49abfc4ec1c6b6037bc5dce1b7f8053c03f6a896e86e0e1d", "41adc445156ecfe5482743f55d0515058aedac53ed40ab20a65a309e7d6267ea", "8bc324acda6e9a5e920aef80559f671c369d9cb2e7c83b42ae8a4af36c9e15a1"]
   },
   {
     day: 23,
     icon: "🌰",
     c1: "#3b2a16", c2: "#6e512b", accent: "#f3dfb8",
     pattern: "waves", tilt: -5,
-    question: "Zwei Väter und zwei Söhne teilen drei Brötchen, und jeder bekommt ein ganzes. Wie viele Personen sind es?",
-    hint: "Einer der Männer ist gleichzeitig Vater und Sohn.",
-    explanation: "Es sind Großvater, Vater und Sohn – drei Personen, zwei Väter und zwei Söhne.",
-    reveal: "Mw==",
-    check: ["37c13adbf9753bd50d18b5c62b271b0bd103fb97ffbadc04280cad6760e7a90a", "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce", "6b70e2d592dd17196b7940574ee89f31c354435338179245457ad54064ba7f77"]
+    question: "Ich habe Haare, aber keinen Kopf. Ich stehe auf einem Fuß, aber ich habe kein Bein.",
+    hint: "Man benutzt mich zum Malen oder zum Anstreichen.",
+    explanation: "Der Pinsel hat Borsten (Haare) und einen Stiel (Fuß) – Kopf und Bein hat er nicht.",
+    reveal: "bGVzbmlQ",
+    check: ["4f7cfe04cf951d940a9690acb75437cafa7a68558e1878409ac354dd00374864", "d45fda3140a389c6258c676480652ceca87afd8cf99b0f95ad35d6683b863fe3", "e54840c80ed91875f0ded9999fba5c99201fce6889ca08d39c14ce0f64213665"]
   },
   {
     day: 24,
     icon: "🌟",
     c1: "#3a2a0f", c2: "#a8802a", accent: "#fff0bf",
     pattern: "checks", tilt: 0,
-    question: "Fünf Personen geben sich einmal die Hand – jeder mit jedem. Wie viele Handschläge sind es?",
-    hint: "Die erste Person schüttelt vier Hände, die nächste nur noch drei – und so weiter.",
-    explanation: "4 + 3 + 2 + 1 = 10 Handschläge.",
-    reveal: "MDE=",
-    check: ["4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5", "bedd6f98909f0da2622f39ce0312e19bf85886fef4fcbe81aee8a343fc0aa763"]
+    question: "Wenn du meinen Namen aussprichst, bin ich nicht mehr da.",
+    hint: "Man hört mich nicht – aber man merkt sofort, wenn ich fehle.",
+    explanation: "Sobald du „Stille“ sagst, ist sie vorbei.",
+    reveal: "ZWxsaXRT",
+    check: ["7205db2686ea2320c22684b53aa958ca560f4293d2667baecd80ae0fb698abad", "b32b37ac883bd1d8cf26f86bf585061fa7087079e1d12bf1b135eeb7964b61da", "c1c8c21a158811695e425eb46ef1fd9093e058daf3d91d113bac762ed829f0ad"]
   }
   ]
 };

@@ -120,13 +120,13 @@ tools/make_hash.py  Hilfsskript für neue Antworten
 14. Wissen
 15. Erinnerung
 16. R
-17. 20
-18. 2
-19. 5 Cent
-20. 4
-21. 8
-22. 47
-23. 3
-24. 10
+17. Handschuh
+18. Spiegel
+19. Hoffnung
+20. Traum
+21. Zukunft
+22. Angst
+23. Pinsel
+24. Stille
 
 </details>
